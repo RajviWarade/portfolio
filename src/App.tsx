@@ -1,4 +1,4 @@
-import './App.css'
+import "./App.css";
 
 function App() {
   return (
@@ -31,14 +31,16 @@ function App() {
         <section className="hero" id="top" aria-label="Intro">
           <div className="container heroGrid">
             <div className="heroCopy">
-              <p className="pill">Open to internships · Frontend / Full‑stack</p>
+              <p className="pill">
+                Open to internships · Frontend / Full‑stack
+              </p>
               <h1 className="heroTitle">
                 Hi, I’m <span className="accent">Rajvi</span>.
                 <br />I build clean, fast web experiences.
               </h1>
               <p className="heroSubtitle">
-                I’m a developer who loves shipping polished UI, accessible design, and
-                reliable code. Here are a few projects I’m proud of.
+                I’m a developer who loves shipping polished UI, accessible
+                design, and reliable code. Here are a few projects I’m proud of.
               </p>
 
               <div className="heroActions">
@@ -57,7 +59,11 @@ function App() {
                 <span className="dot" aria-hidden="true">
                   ·
                 </span>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   LinkedIn
                 </a>
                 <span className="dot" aria-hidden="true">
@@ -99,9 +105,10 @@ function App() {
           <div className="container">
             <h2 className="sectionTitle">About</h2>
             <p className="sectionLead">
-              I like building products that feel great to use—clean layout, smooth
-              interactions, and thoughtful edge-cases. I’m comfortable across the stack,
-              but I’m happiest when I’m turning ideas into a crisp interface.
+              I like building products that feel great to use—clean layout,
+              smooth interactions, and thoughtful edge-cases. I’m comfortable
+              across the stack, but I’m happiest when I’m turning ideas into a
+              crisp interface.
             </p>
 
             <div className="grid2">
@@ -129,7 +136,9 @@ function App() {
           <div className="container">
             <div className="sectionHeader">
               <h2 className="sectionTitle">Projects</h2>
-              <p className="sectionHint">Replace these with your real projects.</p>
+              <p className="sectionHint">
+                Replace these with your real projects.
+              </p>
             </div>
 
             <div className="cards3">
@@ -139,8 +148,8 @@ function App() {
                   <span className="badge">React</span>
                 </div>
                 <p className="projectDesc">
-                  A tidy task manager with filters, keyboard shortcuts, and local
-                  persistence.
+                  A tidy task manager with filters, keyboard shortcuts, and
+                  local persistence.
                 </p>
                 <div className="projectLinks">
                   <a href="#" aria-disabled="true">
@@ -158,7 +167,8 @@ function App() {
                   <span className="badge">TypeScript</span>
                 </div>
                 <p className="projectDesc">
-                  Product listing UI with search, sorting, and a cart experience.
+                  Product listing UI with search, sorting, and a cart
+                  experience.
                 </p>
                 <div className="projectLinks">
                   <a href="#" aria-disabled="true">
@@ -176,8 +186,8 @@ function App() {
                   <span className="badge">Full‑stack</span>
                 </div>
                 <p className="projectDesc">
-                  A small dashboard consuming a REST API with loading/error states done
-                  right.
+                  A small dashboard consuming a REST API with loading/error
+                  states done right.
                 </p>
                 <div className="projectLinks">
                   <a href="#" aria-disabled="true">
@@ -197,16 +207,16 @@ function App() {
             <h2 className="sectionTitle">Skills</h2>
             <div className="chips">
               {[
-                'React',
-                'TypeScript',
-                'JavaScript',
-                'HTML',
-                'CSS',
-                'Vite',
-                'Node.js',
-                'Git',
-                'REST APIs',
-                'Accessibility',
+                "React",
+                "TypeScript",
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "Vite",
+                "Node.js",
+                "Git",
+                "REST APIs",
+                "Accessibility",
               ].map((skill) => (
                 <span className="chip" key={skill}>
                   {skill}
@@ -221,13 +231,19 @@ function App() {
             <div>
               <h2 className="sectionTitle">Contact</h2>
               <p className="sectionLead">
-                Want to collaborate or hire me? Send a message—I'll reply quickly.
+                Want to collaborate or hire me? Send a message—I'll reply
+                quickly.
               </p>
               <div className="contactLinks">
                 <a className="button primary" href="mailto:rajvi@example.com">
                   Email me
                 </a>
-                <a className="button ghost" href="https://github.com/" target="_blank" rel="noreferrer">
+                <a
+                  className="button ghost"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   GitHub
                 </a>
               </div>
@@ -236,13 +252,18 @@ function App() {
             <form
               className="contactForm"
               onSubmit={(e) => {
-                e.preventDefault()
-                alert('Demo form — wire this to a backend or form provider.')
+                e.preventDefault();
+                alert("Demo form — wire this to a backend or form provider.");
               }}
             >
               <label className="field">
                 <span>Name</span>
-                <input name="name" placeholder="Your name" autoComplete="name" required />
+                <input
+                  name="name"
+                  placeholder="Your name"
+                  autoComplete="name"
+                  required
+                />
               </label>
               <label className="field">
                 <span>Email</span>
@@ -256,7 +277,12 @@ function App() {
               </label>
               <label className="field fieldFull">
                 <span>Message</span>
-                <textarea name="message" rows={4} placeholder="Tell me about your idea..." required />
+                <textarea
+                  name="message"
+                  rows={4}
+                  placeholder="Tell me about your idea..."
+                  required
+                />
               </label>
               <button className="button primary" type="submit">
                 Send
@@ -273,7 +299,7 @@ function App() {
         </div>
       </footer>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
