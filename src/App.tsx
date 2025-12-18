@@ -295,7 +295,7 @@ function App() {
       <footer className="footer">
         <div className="container footerInner">
           <p>© {new Date().getFullYear()} Rajvi. Built with React + Vite.</p>
-          <a href="#top">Back to top</a>
+          {/* <a href="#top">Back to top</a> */}
         </div>
       </footer>
     </div>
