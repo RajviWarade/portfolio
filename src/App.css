@@ -1,0 +1,447 @@
+.page {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.skipLink {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  z-index: 50;
+}
+.skipLink:focus {
+  left: 0.75rem;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: color-mix(in oklab, var(--bg), transparent 30%);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid color-mix(in oklab, var(--border), transparent 20%);
+}
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+  gap: 1rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--text);
+}
+.brandMark {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #0b0d12;
+  font-weight: 800;
+}
+.brandText {
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+.nav a:hover {
+  color: var(--text);
+}
+.navCta {
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 30%);
+}
+
+.hero {
+  padding: 5.25rem 0 3.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: -30% -30% auto -30%;
+  height: 420px;
+  background: radial-gradient(circle at 30% 40%, color-mix(in oklab, var(--accent), transparent 45%), transparent 55%),
+    radial-gradient(circle at 70% 35%, color-mix(in oklab, var(--accent2), transparent 55%), transparent 60%);
+  pointer-events: none;
+  filter: blur(12px);
+}
+
+.heroGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.pill {
+  display: inline-flex;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  background: color-mix(in oklab, var(--surface), transparent 40%);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.heroTitle {
+  margin: 0.9rem 0 0.75rem;
+  font-size: clamp(2.2rem, 4vw, 3.35rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+.accent {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.heroSubtitle {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 60ch;
+}
+
+.heroActions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1rem 0 1.25rem;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--text);
+  background: color-mix(in oklab, var(--surface), transparent 10%);
+  cursor: pointer;
+}
+.button:hover {
+  border-color: color-mix(in oklab, var(--border), var(--text) 20%);
+  transform: translateY(-1px);
+}
+.button:active {
+  transform: translateY(0px);
+}
+.button.primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #0b0d12;
+  border-color: transparent;
+}
+.button.ghost {
+  background: color-mix(in oklab, var(--surface), transparent 35%);
+}
+
+.heroMeta {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+.heroMeta a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 650;
+}
+.heroMeta a:hover {
+  color: var(--text);
+}
+.dot {
+  opacity: 0.6;
+}
+
+.heroCard {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 10%);
+  border-radius: 16px;
+  padding: 1.1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.heroCardTop {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, color-mix(in oklab, var(--accent), transparent 15%), color-mix(in oklab, var(--accent2), transparent 20%));
+  border: 1px solid color-mix(in oklab, var(--border), transparent 20%);
+  color: var(--text);
+  font-weight: 850;
+}
+.heroName {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.heroRole {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+}
+.facts {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+}
+.fact {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+.fact dt {
+  color: var(--muted);
+  font-weight: 650;
+}
+.fact dd {
+  margin: 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.section {
+  padding: 3.2rem 0;
+}
+.sectionTitle {
+  margin: 0 0 0.6rem;
+  font-size: 1.65rem;
+  letter-spacing: -0.02em;
+}
+.sectionLead {
+  margin: 0 0 1.3rem;
+  color: var(--muted);
+  max-width: 70ch;
+}
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.sectionHint {
+  margin: 0;
+  color: var(--muted);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+.card {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 10%);
+  border-radius: 16px;
+  padding: 1.1rem;
+}
+.cardTitle {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+}
+.list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.cards3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin-top: 1rem;
+}
+.projectCard {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 10%);
+  border-radius: 16px;
+  padding: 1.1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+.projectTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.projectTitle {
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+.badge {
+  font-weight: 750;
+  font-size: 0.85rem;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in oklab, var(--surface), transparent 30%);
+}
+.projectDesc {
+  margin: 0;
+  color: var(--muted);
+}
+.projectLinks {
+  display: flex;
+  gap: 0.8rem;
+}
+.projectLinks a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 650;
+}
+.projectLinks a:hover {
+  color: var(--text);
+}
+.projectLinks a[aria-disabled='true'] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.chips {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+}
+.chip {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.45rem 0.7rem;
+  background: color-mix(in oklab, var(--surface), transparent 18%);
+  color: var(--text);
+  font-weight: 650;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+.contactLinks {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.contactForm {
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 10%);
+  border-radius: 16px;
+  padding: 1.1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+.field span {
+  color: var(--muted);
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--surface), transparent 15%);
+  color: var(--text);
+  padding: 0.75rem 0.85rem;
+  font: inherit;
+  outline: none;
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: color-mix(in oklab, var(--accent), var(--text) 25%);
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent), transparent 80%);
+}
+.fieldFull {
+  grid-column: 1 / -1;
+}
+
+.footer {
+  padding: 2rem 0 2.5rem;
+  border-top: 1px solid var(--border);
+}
+.footerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+.footerInner a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 650;
+}
+.footerInner a:hover {
+  color: var(--text);
+}
+
+@media (max-width: 900px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+  .cards3 {
+    grid-template-columns: 1fr;
+  }
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}
